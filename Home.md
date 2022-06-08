@@ -1,5 +1,6 @@
 # Welcome to the M.I.B._More-Incredible-Bash Wiki!
 
+All about M.I.B will be available soon on these and more pages.
 
 ## M.I.B - Classic putty interface (not maintained)
 From the very beginning of M.I.B. - before the metainfo2 exploit was known.
@@ -102,5 +103,6 @@ You should see (a more colourful) menu with the following content:
 **	L - GPL License
 		please take a look and note our license```
 
-![grafik](https://user-images.githubusercontent.com/98130152/172719804-de4efef6-cc93-45f2-ad62-d6d642e9c738.png)
+![grafik](https://user-images.githubusercontent.com/98130152/172721702-19aaac66-f4a1-4477-a415-89d07187f71b.png)
+
 
