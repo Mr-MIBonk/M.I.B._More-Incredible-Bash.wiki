@@ -3,7 +3,28 @@
 
 All about M.I.B will be available soon on these and more pages.
 
-## M.I.B - Classic putty interface (not maintained)
+## M.I.B GEM - SD only solution
+
+```
+M.I.B in Green Engineering Menu - GEM:
+  Insert the SD card into slot SD1 of your MHI2 unit.
+  Enter Engineering/Red Menu to start SW Update. Select UPDATE, select SD card, select "M.I.B. Launcher V1.0", START update.
+   Installtion of M.I.B. on your Unit will start. The unit will restart three time until update process is finished.
+    GEM will be activated as part of the installation.
+    SVM error has to be cleared via M.I.B. function in GEM after installation
+  Enter GEM on your unit and have FUN! 
+  Select ==>>M.I.B.-More_Incredible_Bash<<==
+  Check GEM_menu_structure.png for details on the existing menus and function.
+  
+  NOTE:  SD card has to be placed in unit (SD1) to enable M.I.B. in GEM. --> no SD no M.I.B.
+         GEM screen layout is fitted to 9.2'' screens - should work OK on 8'', but will have text cutted on smaller than 8''
+
+ Update to new M.I.B. version:
+  No need to reinstall M.I.B if you want to use a new version.
+  Just create a fresh SD with latest M.I.B. version and insert into uni
+```
+
+## M.I.B Classic - putty interface (not maintained)
 From the very beginning of M.I.B. - before the metainfo2 exploit was known.
 Not maintained anymore, basic functions are still available:
 
