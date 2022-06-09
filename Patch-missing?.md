@@ -5,6 +5,8 @@ In case you want to use your own patches (not recommended) - ask us first to hel
 
 * Create a zip od the /backup/ folder on SD and upload it. If file seize is too big for GITHUB use service like filehorst.de
 
+
+
 How a patch folder is built up: 
 * For each SW-train a seperate folder is needed e.g. /patches/MHI2_ER_SKG13_P4526_MU1440_PATCH
 * The folder has to contain the patched ifs-root-stage2 image with the following naming syntax:
