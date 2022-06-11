@@ -14,4 +14,4 @@ How a patch folder is built up:
 * image length is on byte 0x20 position 04-07 in little Endian of the original ifs-root-stage2 image (e.g. fresh from FW update)
 * addfec.txt with the FECs you want to add to your FecContainer.fec and stock ExceptionList.txt. Get these from any of the other prepared patch folder.
 
-Patch files are not part of this repo
+## **Patch files are not part of this repo**
