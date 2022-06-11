@@ -14,7 +14,7 @@ Copy to SD card - metainfo2.txt has to be in SD root level:
 
 * Make sure that your SD card is not write protected.
 
-Patch Info:
+## Patch Info:
 * Pre-patched (CP, FEC and VCRN) ifs-root-stage2 images can be found for all recent MHI2 FW versions: [mib.mibsolution.one](mib.mibsolution.one)
 * You only have to copy the folder(s) you need for your car(s) - e.g. /patches/MHI2_ER_SKG13_P4526_MU1440_PATCH
 * If you copy all patches to SD card, M.I.B will automatically select the right one based on train, MU and ifs-root-stage2 file checksum.
