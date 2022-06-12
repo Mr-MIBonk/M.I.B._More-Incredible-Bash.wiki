@@ -1,3 +1,5 @@
+Feel free to add new once and fill gaps!
+
 # Known hashes and passwords:
 
 | HASH          | Password |
