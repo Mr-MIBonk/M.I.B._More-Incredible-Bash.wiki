@@ -96,7 +96,7 @@ Use the GEM [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredib
 
 # 3. Do stuff :smirk:
 
-Most likely, you want to patch your unit to enable new FECs or doe some coding?!
+Most likely, you want to patch your unit to enable new FECs or do fun stuff?!
 Explore GEM and use what you need
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173447954-d06d66a9-9022-4aa4-87d9-92e125d545c6.png)
