@@ -1,4 +1,4 @@
-**Selection of the most important M.I.B functions - there are more to explore in GEM menus!**
+**Selection of the most important M.I.B functions - there are more to explore in M.I.B GEM menus!**
 
 # SVM fix
 
