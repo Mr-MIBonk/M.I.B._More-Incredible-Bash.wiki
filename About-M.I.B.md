@@ -1,6 +1,6 @@
 ## M.I.B GEM - SD only solution
 
-[Check here for detailed instruction on how to prepare and use M.I.B SD](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Prepare-M.I.B-SD-card-&-install-M.I.B)
+:information_source: [Check here for detailed instruction on how to prepare and use M.I.B SD](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Prepare-M.I.B-SD-card-&-install-M.I.B)
 
 ```
 M.I.B in Green Engineering Menu - GEM:
