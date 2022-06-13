@@ -6,6 +6,10 @@
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173429464-dfb4c52d-99cd-4f69-8c7f-62091251067e.png)
 
+:information_source: You might also want to get latest [patch collection ](https://mib.mibsolution.one) 
+
+![image](https://user-images.githubusercontent.com/98130152/173449188-c3ebf037-d4ed-43e1-a35a-40c42d1811c5.png)
+
 ## 2. Open zip archive:
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173429715-14a8ff4c-eece-4b20-bcb5-cf3e6f775af9.png)
@@ -30,6 +34,12 @@
 ![grafik](https://user-images.githubusercontent.com/98130152/173430365-05bbac51-31eb-4ad0-a6dc-66d3c1337fdb.png)
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173430275-c24010ba-07b5-45f4-86b2-2ae13d66d671.png)
+
+Add patch files:
+
+![image](https://user-images.githubusercontent.com/98130152/173449627-a53777da-7d52-458b-82d9-1b195b3f9a2c.png)
+
+![image](https://user-images.githubusercontent.com/98130152/173450162-0026722e-15ff-46d7-ab31-54e4304fb2e9.png)
 
 ## 5. Insert SD card into your MHI2 unit
 
