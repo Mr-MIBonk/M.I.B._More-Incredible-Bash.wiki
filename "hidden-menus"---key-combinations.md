@@ -1,3 +1,5 @@
+:information_source: Red Engineering Menu/Service Mode menu can always be entered. GreenEngineering Menu and other functions are only available AFTER Development Mode is enbaled on unit. This is done by M.I.B during installation. Hence they will be available after M.I.B installation.
+
 # VW, SKODA, SEAT
 
 :information_source: Depending on brand and car model buttons will be placed different around the screens. But they will always be clearly labled.
@@ -11,7 +13,7 @@ Reboot | `Volume Wheel` for 10 seconds | “hard” reboot some changes to codin
 
 # AUDI
 
-Model | REM(Red Engineering Menu) | GEM(Green Engineering Menu) | Reboot | Screenshot
+Model | REM (Red Engineering Menu) | GEM (Green Engineering Menu) | Reboot | Screenshot
 -- | -- | -- | -- | --
 A4/A5/Q5 2017-2020 | ![grafik](https://user-images.githubusercontent.com/98130152/173435535-cbf1e695-d9d1-4cf5-9926-9d6fd8e53411.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173435599-daff6a13-66d1-444b-9b70-162ee32b444d.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173435652-a64301a9-4f52-400a-b5e9-8a63e7bc9522.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173435710-c1f80bdb-61ba-45ab-a279-9960fdba0d59.png)
 A4 (8W) manual geaerbox | ![grafik](https://user-images.githubusercontent.com/98130152/173435849-84b6ac86-3101-4383-af86-a7282ad7ac2f.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173435911-4471eea8-f3f1-47ed-ab30-adf9c9fb3c29.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173435962-c349347c-7c0c-4878-bce1-1fc22f383e7a.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173435984-7b5631d9-6d3d-4f2b-acdb-0d241b1ae025.png)
