@@ -1,3 +1,14 @@
+# VW, SKODA, SEAT
+
+:information_source: Depending on brand and car model buttons will be placed different around the screens. But they will always be clearly labled.
+
+Function | Shortcut | Additional Info
+-- | -- | --
+Service Mode menu | `MENU` for 3 seconds |  
+Testmode menue | `MENU` for 10 seconds | DEV Mode has to be enabled :video_camera:[LINK](https://youtu.be/Z8nG65Q-8dI)
+Screenshot to SD card | `MEDIA` for 3 seconds | DEV Mode has to be enabled“bling” sound confirms screenshot
+Reboot | `Volume Wheel` for 10 seconds | “hard” reboot some changes to coding or adaptions might be lost, especially when using M.I.B or MIB-Toolbox
+
 # AUDI
 
 Model | REM(Red Engineering Menu) | GEM(Green Engineering Menu) | Reboot | Screenshot
@@ -19,7 +30,7 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436715-5b4066ad-fe97-4c64-b297-44ea46de2f65.png)
 
-#BENTLEY
+# BENTLEY
 
 ## BYSUV
 
@@ -29,14 +40,7 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436924-65cf1e33-f66f-45a1-b97d-5921fa91d9a3.png)
 
-# VW, SKODA, SEAT
 
-Function | Shortcut | Additional Info
--- | -- | --
-Service Mode menu | `MENU` for 3 seconds |  
-Testmode menue | `MENU` for 10 seconds | DEV Mode has to be enabled :video_camera:[LINK](https://youtu.be/Z8nG65Q-8dI)
-Screenshot to SD card | `MEDIA` for 3 seconds | DEV Mode has to be enabled“bling” sound confirms screenshot
-Reboot | `Volume Wheel` for 10 seconds | “hard” reboot some changes to coding or adaptions might be lost, especially when using M.I.B or MIB-Toolbox
 
 
 
