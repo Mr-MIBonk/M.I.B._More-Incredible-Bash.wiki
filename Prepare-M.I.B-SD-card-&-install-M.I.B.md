@@ -1,4 +1,4 @@
-# I Prepare M.I.B SD card
+# I - Prepare M.I.B SD card
 
 ## 1. Download latest M.I.B version:
 
@@ -37,7 +37,7 @@
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173432527-6a27e8a6-dd5f-4a09-a03f-27eaaf21eda0.png)
 
-# II Install M.I.B
+# II - Install M.I.B
 
 In detail the installation process is different on all brands due to slightly different design of the graphical user interface.
 However, the main steps are always the same.
