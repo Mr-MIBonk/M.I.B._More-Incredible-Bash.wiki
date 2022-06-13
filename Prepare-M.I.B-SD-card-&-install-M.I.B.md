@@ -42,7 +42,7 @@
 In detail installation process is different on all brands due to slightly different design of the graphical user interface.
 However, the main steps are always the same.
 
-Each brand and also certain train versions have their own key combinations to enter these "hidden" menus.
+Each brand and also certain train versions have their own [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) to enter these "hidden" menus.
 There are ofter several names used on different brands.
 
 The one we need to install M.I.B is a special menu which enables us to install stuff like: FW updates, new maps and also M.I.B
