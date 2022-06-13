@@ -68,4 +68,25 @@ The one we need to install M.I.B is a special menu which enables us to install s
 
 :information_source: You might notice a Software Version Management Error (SVM) in 5F after M.I.B install. Remove it by running ["SVM fix" function](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Main-M.I.B-functions#svm-fix) in M.I.B
 
+# III - Enter Green Engineering Menu (GEM) to run M.I.B
 
+After M.I.B installation is finished and the unit has booted up you have to enter GEM.
+
+:information_source: Plase note: GEM needs a moment after a unit cold boot to accessible - up to 5 minutes are possible
+
+Use the GEM [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) valid for your unit to enter GEM.
+
+# 1. Select =>m.i.b.<= from GEM menu
+
+![grafik](https://user-images.githubusercontent.com/98130152/173447457-c4174b4a-2fd8-4127-ba17-996f3a3155d6.png)
+
+# 2. Run a backup
+
+![grafik](https://user-images.githubusercontent.com/98130152/173447593-99c5808a-6ac8-4f65-99b1-4640676b526f.png)
+
+# 3. Do stuff :smirk:
+
+Most likely, you want to patch your unit to enable new FECs or doe some coding?!
+Explore GEM and use what you need
+
+![grafik](https://user-images.githubusercontent.com/98130152/173447954-d06d66a9-9022-4aa4-87d9-92e125d545c6.png)
