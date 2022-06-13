@@ -57,7 +57,7 @@ Each brand and also certain train versions have their own [key combinations](htt
 ## 1. Enter Service Mode Menu/Red Engineering Menu (REM)
 The one we need to install M.I.B is a special menu which enables us to install stuff like: FW updates, new maps and also M.I.B
 ## 2. Select Software Update
-## 3. Select installation source --> SD card (SD1)
+## 3. Select installation source --> SD card (SD1), select "M.I.B. Launcher V1.0"
 ## 4. Start Update
 
 | VW | SKODA | SEAT |
