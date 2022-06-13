@@ -1,4 +1,4 @@
-# Prepare M.I.B SD card
+# I Prepare M.I.B SD card
 
 ## 1. Download latest M.I.B version:
 
@@ -37,15 +37,35 @@
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173432527-6a27e8a6-dd5f-4a09-a03f-27eaaf21eda0.png)
 
-# Install M.I.B
+# II Install M.I.B
 
-In detail installation process is different on all brands due to slightly different design of the graphical user interface.
+In detail the installation process is different on all brands due to slightly different design of the graphical user interface.
 However, the main steps are always the same.
 
-Each brand and also certain train versions have their own [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) to enter these "hidden" menus.
-There are ofter several names used on different brands.
+Each brand and also certain train versions have their own [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) to enter "hidden" menus.
 
+## 1. Enter Service Mode Menu/Red Engineering Menu (REM)
 The one we need to install M.I.B is a special menu which enables us to install stuff like: FW updates, new maps and also M.I.B
-* Engineering Menu, Developer Menu, Red Engineering Menu (REM)
+## 2. Select Software Update
+## 3. Select installation source --> SD card (SD1)
+## 4. Start Update
+
+| VW | SKODA | SEAT |
+|---|---|---|
+| ![grafik](https://user-images.githubusercontent.com/98130152/173442952-b2281d0f-3d84-4ec7-8a55-7ea5e60c9531.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173442976-fdae77b5-5e26-435c-a17e-d8b14851eb13.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173442994-31a0963f-68d3-4a2a-a6f2-0f6e406fc385.png) |
+| ![grafik](https://user-images.githubusercontent.com/98130152/173443188-0b95b8de-991d-4237-bfd9-6290e3656ea4.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173443204-5e723776-320d-4cba-a319-60bafcb25f8b.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173443225-74213c84-7ff0-4553-8112-ae0fbb87297b.png) |
+
+| PORSCHE | AUDI | BENTLEY |
+|---|---|---|
+| ![grafik](https://user-images.githubusercontent.com/98130152/173443789-b84b88db-8c1c-45f9-b57b-d02f7faea59f.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173444540-f9eb6734-0ab8-4f67-bb2e-76e7f6ae83c9.png) |   |
+|   |   |   |
+
+## 5. Unit will reboot several times
+* You will see a summary of the installed packages, all completed once will be marked Y(es).
+* Go back on that screen/exit the screen.
+* The next Screen will present something like this: "Start diagnostic tester: Main unit/version...".
+* Press CANCEL
+
+:information_source: You might notice a Software Version Management Error (SVM) in 5F after M.I.B install. Remove it by running "SVM fix" function in M.I.B
 
 
