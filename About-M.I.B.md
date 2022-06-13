@@ -1,5 +1,7 @@
 ## M.I.B GEM - SD only solution
 
+[Check here for detailed instruction on how to prepare and use M.I.B SD](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Prepare-M.I.B-SD-card-&-install-M.I.B)
+
 ```
 M.I.B in Green Engineering Menu - GEM:
   Insert the SD card into slot SD1 of your MHI2 unit.
@@ -16,7 +18,7 @@ M.I.B in Green Engineering Menu - GEM:
 
  Update to new M.I.B. version:
   No need to reinstall M.I.B if you want to use a new version.
-  Just create a fresh SD with latest M.I.B. version and insert into uni
+  Just create a fresh SD with latest M.I.B. version and insert into unit
 ```
 
 ## M.I.B Classic - putty interface (not maintained)
