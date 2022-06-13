@@ -66,6 +66,6 @@ The one we need to install M.I.B is a special menu which enables us to install s
 * The next Screen will present something like this: "Start diagnostic tester: Main unit/version...".
 * Press CANCEL
 
-:information_source: You might notice a Software Version Management Error (SVM) in 5F after M.I.B install. Remove it by running "SVM fix" function in M.I.B
+:information_source: You might notice a Software Version Management Error (SVM) in 5F after M.I.B install. Remove it by running ["SVM fix" function](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Main-M.I.B-functions#svm-fix) in M.I.B
 
 
