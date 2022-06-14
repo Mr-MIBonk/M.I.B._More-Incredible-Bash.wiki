@@ -1,8 +1,8 @@
 
 Name | VW | SKODA | SEAT | AUDI | PORSCHE | BENTLEY  |   |  
 :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--:
-Model | Discovery Pro | Columbus | Navi System Plus |   |   |   |   |  
-Type | MIB2/MIB2.5 | MIB2/MIB2.5 | MIB2 | MMI | PCM4/PCM4.1 |   |   |  
+Model | Discovery Pro | Columbus | Navi System Plus | MMI Navigation Plus |   |   |   |  
+Type | MIB2/MIB2.5 | MIB2/MIB2.5 | MIB2 | MIB2 | PCM4/PCM4.1 |   |   |  
 Train  | MHI2_VWG11<br />MHI2_VWG13 | MHI2_SKG11<br />MHI2_SKG13  | MHI2_SEG11 | MHI2_AU<br />MHI2Q_AU | MHI2_POG11<br />MHI2_POG24 | MHI2_BYSUV<br />MHI2_BYG24 |   |  
   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |  
