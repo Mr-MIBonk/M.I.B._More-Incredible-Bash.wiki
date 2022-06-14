@@ -42,7 +42,23 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436924-65cf1e33-f66f-45a1-b97d-5921fa91d9a3.png)
 
+# Screenshots to SD
 
+## VW/SKODA/SEAT
+Screenshots are directly copied to root of SD card
+
+## AUDI/PORSCHE/BENTLEY
+
+The screenshots are saved on the hard disk of the MMI/PCM unit.
+In order to copy the screenshots to SD card 1, a function in GEM has to be used.
+
+Carry out the following steps:
+* Select "production"
+* Select "debugging_prod"
+* Select "Copy MMX / RCC CoF, ErL & ScS (only AU) to SD1"
+* wait until the copying process is finished ("Copying files to ... done")
+
+The screenshots (and log files) are now on the card in SD1, in a directory (e.g. 01_Export_20160913_115634).
 
 
 
