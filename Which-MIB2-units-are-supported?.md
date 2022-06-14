@@ -1,3 +1,7 @@
+:information_source: **All MHI2 - MIB2 Harman High units are supported by M.I.B**
+
+Naming of these hardware base is different between the brands as shown below.
+
 # MIB2 versions
 
 Brand | VW | SKODA | SEAT | AUDI | PORSCHE | BENTLEY 
