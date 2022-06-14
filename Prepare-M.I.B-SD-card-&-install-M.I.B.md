@@ -71,7 +71,7 @@ The one we need to install M.I.B is a special menu which enables us to install s
 |   |   |   |
 
 ## 5. Unit will reboot several times
-* You will see a summary of the installed packages, all completed once will be marked Y(es).
+* You will see a summary of the installed packages, all completed will be marked Y(es).
 * Go back on that screen/exit the screen.
 * The next Screen will present something like this: "Start diagnostic tester: Main unit/version...".
 * Press CANCEL
@@ -82,7 +82,7 @@ The one we need to install M.I.B is a special menu which enables us to install s
 
 After M.I.B installation is finished and the unit has booted up you have to enter GEM.
 
-:information_source: Plase note: GEM needs a moment after a unit cold boot to accessible - up to 5 minutes are possible
+:information_source: Please note: GEM needs a moment after cold boot of unit to be accessible - up to 5 minutes are normal
 
 Use the GEM [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) valid for your unit to enter GEM.
 
@@ -90,13 +90,16 @@ Use the GEM [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredib
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173447457-c4174b4a-2fd8-4127-ba17-996f3a3155d6.png)
 
-# 2. Run a backup
+# 2. Run backup
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173447593-99c5808a-6ac8-4f65-99b1-4640676b526f.png)
 
 # 3. Do stuff :smirk:
 
-Most likely, you want to patch your unit to enable new FECs or do fun stuff?!
+Most likely, you want to patch your unit to enable new FECs or do some fun stuff?!
 Explore GEM and use what you need
+
+To patch, enable CarPlay and AndroidAuto and add FECs (new maps) go to this screen and run 
+![image](https://user-images.githubusercontent.com/98130152/173599378-83555ddf-ff05-40db-ab47-1c3182ab5a48.png)
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173447954-d06d66a9-9022-4aa4-87d9-92e125d545c6.png)
