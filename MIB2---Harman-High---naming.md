@@ -17,7 +17,7 @@ The hardware itself is absolut identical.
 Same goes for DAB as an option on EU market.<br />
 US market does have SIRIUS based radio.<br />
 
-:information_source: Still, FW can be flashes between all markets, with obvious limitations to hardware (e.g. Sirius will not work in EU, DAB not in the US).
+:information_source: FW can be flashed between all markets, with obvious limitations to hardware (e.g. Sirius will not work in EU, DAB not in the US).
 
 ## HARMAN
 Most of the units are directly built by HARMAN.
