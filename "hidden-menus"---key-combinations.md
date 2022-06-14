@@ -24,6 +24,8 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 # PORSCHE
 
+:information_source: Please note: You have to press these key combinations while you are on HOME screen!
+
 ## POG11
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436668-5e3a162d-f875-48b1-9af7-f9afb67ed67a.png)
@@ -33,6 +35,8 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 ![grafik](https://user-images.githubusercontent.com/98130152/173436715-5b4066ad-fe97-4c64-b297-44ea46de2f65.png)
 
 # BENTLEY
+
+:information_source: Please note: You have to press these key combinations while you are on HOME screen!
 
 ## BYSUV
 
