@@ -1,6 +1,6 @@
 :information_source: **All MHI2(Q) - MIB2 Harman High units are supported by M.I.B**
 
-Naming of these hardware base is different between the brands as shown below.
+Naming of MIB2 hardware is different between the brands as shown below.
 
 # MIB2 versions
 
