@@ -1,3 +1,11 @@
+# Update
+
+:information_source: Updating M.I.B to newer version is very easy.
+
+Get latest version and extract files to existing or new SD card.
+
+Plug SD card back in unit and enter GEM - new M.I.B function will be available!
+
 # Uninstall
 
 M.I.B can be uninstalled from within the GEM.
