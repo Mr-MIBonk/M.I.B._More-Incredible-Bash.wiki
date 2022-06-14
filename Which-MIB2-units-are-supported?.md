@@ -1,4 +1,4 @@
-:information_source: **All MHI2 - MIB2 Harman High units are supported by M.I.B**
+:information_source: **All MHI2(Q) - MIB2 Harman High units are supported by M.I.B**
 
 Naming of these hardware base is different between the brands as shown below.
 
@@ -11,7 +11,20 @@ Type | MIB2<br />MIB2.5 | MIB2<br />MIB2.5 | MIB2 | MIB2 | PCM4<br />PCM4.1 
 Train  | MHI2_VWG11<br />MHI2_VWG13 | MHI2_SKG11<br />MHI2_SKG13  | MHI2_SEG11 | MHI2_AU<br />MHI2Q_AU | MHI2_POG11<br />MHI2_POG24 | MHI2_BYSUV<br />MHI2_BYG24 
   |   |   |   |   |   | 
 
-# Hardware
+## How to check your train version?
+
+The so called train of your MIB2 unit is required to identify the specific software installed on your unit and provides a couple of basic information about the unit.
+
+![grafik](https://user-images.githubusercontent.com/98130152/173676116-f9cd2602-8e74-4441-b4e2-93c3789a2f83.png)
+
+Use [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) to enter ENgineering menu on your unit and check your train version.
+
+![grafik](https://user-images.githubusercontent.com/98130152/173677109-633cc78e-32e1-408b-836a-ea3a536a5126.png)
+
+
+# Hardware MHI2
+
+:information_source: FW can be flashed between all markets, with obvious limitations to hardware (e.g. Sirius will not work in EU, DAB not in the US).
 
 Even though MHI2 units are used by various VAG brands and run slightly different versions of software with the main differente being the GUI.
 The hardware itself is absolut identical.
@@ -21,7 +34,10 @@ The hardware itself is absolut identical.
 Same goes for DAB as an option on EU market.<br />
 US market does have SIRIUS based radio.<br />
 
-:information_source: FW can be flashed between all markets, with obvious limitations to hardware (e.g. Sirius will not work in EU, DAB not in the US).
+## MHI2Q
+
+AUDI has so calles MHI2Q units for some of their car model. They are widely based on the MHI2 hardware and also build by HARMAN.
+Fully supported by M.I.B
 
 ## HARMAN
 Most of the units are directly built by HARMAN.
