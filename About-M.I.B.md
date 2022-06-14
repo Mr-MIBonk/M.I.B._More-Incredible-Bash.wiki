@@ -1,4 +1,11 @@
-## M.I.B GEM - SD only solution
+# Supported MIB2 units
+M.I.B is made to run on the so called VAG **MIB2 Harman High** units.
+These are used under different names on many AG cars starting 2015 until 2021+.
+However, MIB2 units are phasing out now and are replaced with MIB3 hardware (which is NOT supported by M.I.B).
+
+In short all Harman High units with train :star:**MHI2**:star: are supported by M.I.B.
+
+# M.I.B GEM - SD only solution
 
 :information_source: [Check here for detailed instruction on how to prepare and use M.I.B SD](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Prepare-M.I.B-SD-card-&-install-M.I.B)
 
