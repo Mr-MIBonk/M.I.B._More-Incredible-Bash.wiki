@@ -7,8 +7,8 @@
 Function | Shortcut | Additional Info
 -- | -- | --
 Service Mode menu | `MENU` for 3 seconds |  
-Testmode menue | `MENU` for 10 seconds | DEV Mode has to be enabled :video_camera:[LINK](https://youtu.be/Z8nG65Q-8dI)
-Screenshot to SD card | `MEDIA` for 3 seconds | DEV Mode has to be enabled“bling” sound confirms screenshot
+Testmode menu | `MENU` for 10 seconds | DEV Mode has to be enabled :video_camera:[LINK](https://youtu.be/Z8nG65Q-8dI)
+Screenshot to SD card | `MEDIA` for 3 seconds | DEV Mode has to be enabled - “bling” sound confirms screenshot
 Reboot | `Volume Wheel` for 10 seconds | “hard” reboot some changes to coding or adaptions might be lost, especially when using M.I.B or MIB-Toolbox
 
 # AUDI
