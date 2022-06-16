@@ -15,7 +15,7 @@ M.I.B will check FW train before copying files over.
 
 # Known limitations
 1. There is no "click" animation like on the other buttons
-2. On some FW versions the color of the button is slightly off. This is cause by some kind of overlay in GUI.
+2. On some FW versions the color of the button is slightly off. This is cause by some kind of overlay in GUI. <br />
    This is not cause by the button image itself.
 
 # Behind the scenes
