@@ -105,8 +105,8 @@ Use the GEM [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredib
 
 # 3. Do stuff :smirk:
 
-Most likely, you want to patch your unit to enable new FECs or do some fun stuff?!
-Explore GEM and use what you need
+Most likely, you want to patch your unit to enable new FECs or do some fun stuff?!<br />
+**Explore M.I.B GEM and use what you need and check M.I.B functions in this Wiki.**
 
 To patch, enable CarPlay and AndroidAuto and add FECs (new maps) go to this screen and run 
 ![image](https://user-images.githubusercontent.com/98130152/173599378-83555ddf-ff05-40db-ab47-1c3182ab5a48.png)
