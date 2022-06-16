@@ -8,11 +8,11 @@ These M.I.B functions will enable widescreen display of CarPlay and AndroidAuto 
 
 ![image](https://user-images.githubusercontent.com/98130152/174013698-27a71368-734f-4d62-bd79-f5e1c658ec75.png)
 
-## Train:
+## Supported FW Trains:
 
 Trains looking like this are supported:
-* MHI2_XX_BYG24_XXXXX
-* MHI2_XX_POG24_XXXXX
+* MHI2_XX_BYG24_XXXXX - Bentley
+* MHI2_XX_POG24_XXXXX - Porsche
 
 [How to check your train](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F#how-to-check-your-train-version)
 
