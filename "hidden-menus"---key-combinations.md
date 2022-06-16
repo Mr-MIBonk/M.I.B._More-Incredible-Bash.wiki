@@ -26,6 +26,8 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 :information_source: **Please note:** You have to press these key combinations while you are on HOME screen!
 
+![grafik](https://user-images.githubusercontent.com/98130152/173998392-d3d58ae1-d522-40e0-9ff0-79ed8952f22c.png)
+
 ## POG11
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436668-5e3a162d-f875-48b1-9af7-f9afb67ed67a.png)
