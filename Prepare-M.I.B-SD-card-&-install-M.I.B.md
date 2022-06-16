@@ -37,6 +37,8 @@
 
 Add patch files:
 
+:information_source: You can unpack all patches or just the one for your specific FW. M.I.B will **automatically** select the right one!
+
 ![image](https://user-images.githubusercontent.com/98130152/173449627-a53777da-7d52-458b-82d9-1b195b3f9a2c.png)
 
 ![image](https://user-images.githubusercontent.com/98130152/173450162-0026722e-15ff-46d7-ab31-54e4304fb2e9.png)
@@ -57,7 +59,8 @@ Each brand and also certain train versions have their own [key combinations](htt
 ## 1. Enter Service Mode Menu/Red Engineering Menu (REM)
 The one we need to install M.I.B is a special menu which enables us to install stuff like: FW updates, new maps and also M.I.B
 ## 2. Select Software Update
-## 3. Select installation source --> SD card (SD1), select "M.I.B. Launcher V1.0"
+## 3. Select installation source --> SD card (SD1) (--> select Standard) --> select "M.I.B. Launcher V1.0"
+## 4. only one package will be updated -> Launcher Y
 ## 4. Start Update
 
 | VW | SKODA | SEAT |
@@ -70,11 +73,11 @@ The one we need to install M.I.B is a special menu which enables us to install s
 | ![grafik](https://user-images.githubusercontent.com/98130152/173443789-b84b88db-8c1c-45f9-b57b-d02f7faea59f.png) | ![grafik](https://user-images.githubusercontent.com/98130152/173444540-f9eb6734-0ab8-4f67-bb2e-76e7f6ae83c9.png) |   |
 |   |   |   |
 
-## 5. Unit will reboot several times
-* You will see a summary of the installed packages, all completed will be marked Y(es).
+## 5. Unit will reboot three times
+* You will see a summary of the installed packages, all completed will be marked Y(es) (only Launcher in case of M.I.B install).
 * Go back on that screen/exit the screen.
 * The next Screen will present something like this: "Start diagnostic tester: Main unit/version...".
-* Press CANCEL
+* **Press CANCEL**
 
 :information_source: You might notice a Software Version Management Error (SVM) in 5F after M.I.B install. Remove it by running ["SVM fix" function](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Main-M.I.B-functions#svm-fix) in M.I.B
 
