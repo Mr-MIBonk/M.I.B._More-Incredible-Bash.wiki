@@ -24,7 +24,7 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 # PORSCHE
 
-:information_source: Please note: You have to press these key combinations while you are on HOME screen!
+:information_source: **Please note:** You have to press these key combinations while you are on HOME screen!
 
 ## POG11
 
@@ -34,17 +34,23 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436715-5b4066ad-fe97-4c64-b297-44ea46de2f65.png)
 
+:information_source: Key combination for screenshot was not discovered yet.
+
 # BENTLEY
 
-:information_source: Please note: You have to press these key combinations while you are on HOME screen!
+:information_source: **Please note:** You have to press these key combinations while you are on HOME screen!
 
 ## BYSUV
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436804-6ba208dc-d94b-40ed-8504-ab0a6749d52e.png)
 
+:information_source: Key combination for screenshot was not discovered yet.
+
 ## BYG24
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173436924-65cf1e33-f66f-45a1-b97d-5921fa91d9a3.png)
+
+:information_source: Key combination for screenshot was not discovered yet.
 
 # Screenshots to SD
 
