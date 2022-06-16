@@ -6,6 +6,14 @@ These M.I.B functions will enable widescreen display of CarPlay and AndroidAuto 
 
 ![image](https://user-images.githubusercontent.com/98130152/174013698-27a71368-734f-4d62-bd79-f5e1c658ec75.png)
 
+## Train:
+
+Trains looking like this are supported:
+* MHI2_XX_BYG24_XXXXX
+* MHI2_XX_POG24_XXXXX
+
+**Please Note:** M.I.B installation script will check train on unit and **ONLY** install patch if all fits!
+
 # Patch results
 
 ## Porsche
