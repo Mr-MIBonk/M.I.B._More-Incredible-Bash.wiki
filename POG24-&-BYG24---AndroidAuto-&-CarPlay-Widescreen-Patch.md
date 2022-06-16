@@ -2,6 +2,8 @@
 
 These M.I.B functions will enable widescreen display of CarPlay and AndroidAuto on Porsche and Bentley G24 units.
 
+**Please Note:** M.I.B installation script will check train on unit and **ONLY** install patch if all fits!
+
 ![image](https://user-images.githubusercontent.com/98130152/174013812-91501bc5-49dc-451e-bec1-350d58ef3462.png)
 
 ![image](https://user-images.githubusercontent.com/98130152/174013698-27a71368-734f-4d62-bd79-f5e1c658ec75.png)
@@ -13,8 +15,6 @@ Trains looking like this are supported:
 * MHI2_XX_POG24_XXXXX
 
 [How to check your train](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F#how-to-check-your-train-version)
-
-**Please Note:** M.I.B installation script will check train on unit and **ONLY** install patch if all fits!
 
 # Patch results
 
