@@ -1,4 +1,4 @@
-
+This M.I.B function will enable widescreen display of CarPlay and AndroidAuto on Porsche and Bentley G24 units.
 
 # Porsche
 
