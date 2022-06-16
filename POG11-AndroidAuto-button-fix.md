@@ -4,7 +4,7 @@ https://github.com/mrfixpl/mib2-porsche-androidAuto-icon/tree/main/custom/30
 # Install AA button fix
 M.I.B will check FW train before copying files over.
 
-![SCREENSHOT_(Sdl_7DD2(Tg;Sgi))_TIME_2000_01_01_00_00_00_GEOCOORD_LAT_48 762_LONG_11 425_4191098_Nr_3](https://user-images.githubusercontent.com/98130152/174076513-626cffba-09f7-49fc-843b-9aa4b07fa289.png)
+![image](https://user-images.githubusercontent.com/98130152/174076513-626cffba-09f7-49fc-843b-9aa4b07fa289.png)
 
 ## Before:
 
