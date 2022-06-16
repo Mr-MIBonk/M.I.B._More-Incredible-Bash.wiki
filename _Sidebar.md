@@ -17,6 +17,9 @@
 ["hidden menus" key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations)<br />
 [Patch Missing?](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Patch-missing%3F)<br />
 
+# Knowledge Base
+[FW compatibility table](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/M.I.B.-Tool-FW-compatibility-table)<br />
+[MHI2 known passwords and hashes](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/MHI2----known-passwords-and-hashes)<br />
 
 
 
