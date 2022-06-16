@@ -12,6 +12,8 @@ Trains looking like this are supported:
 * MHI2_XX_BYG24_XXXXX
 * MHI2_XX_POG24_XXXXX
 
+[How to check your train](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F#how-to-check-your-train-version)
+
 **Please Note:** M.I.B installation script will check train on unit and **ONLY** install patch if all fits!
 
 # Patch results
