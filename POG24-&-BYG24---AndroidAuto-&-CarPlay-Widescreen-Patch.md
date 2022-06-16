@@ -1,22 +1,30 @@
-This M.I.B function will enable widescreen display of CarPlay and AndroidAuto on Porsche and Bentley G24 units.
+# M.I.B GEM screens
 
-# Porsche
+These M.I.B functions will enable widescreen display of CarPlay and AndroidAuto on Porsche and Bentley G24 units.
 
-## POG24 - AndroidAuto
+![image](https://user-images.githubusercontent.com/98130152/174013812-91501bc5-49dc-451e-bec1-350d58ef3462.png)
+
+![image](https://user-images.githubusercontent.com/98130152/174013698-27a71368-734f-4d62-bd79-f5e1c658ec75.png)
+
+# Patch results
+
+## Porsche
+
+### POG24 - AndroidAuto
 
 ![image](https://user-images.githubusercontent.com/98130152/174011063-35567bcd-9f2d-41ff-b7e3-5e3448ba1d0b.png)
 
-## Porsche POG24 - CarPlay
+### Porsche POG24 - CarPlay
 
 ![image](https://user-images.githubusercontent.com/98130152/174011083-ee36751e-d9b4-41b2-9b35-1886e43ac87c.png)
 
-# Bentley
+## Bentley
 
-## BYG24 - CarPlay
+### BYG24 - CarPlay
 
 ![image](https://user-images.githubusercontent.com/98130152/174011120-86a97852-3c64-487d-af1f-fceb633b4e36.png)
 
-## BYG24 - AndroidAuto
+### BYG24 - AndroidAuto
 
 * AndroidAuto most likely will also work on Bentley (not tested yet).
 * Anyone already has experience?
