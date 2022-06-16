@@ -1,4 +1,4 @@
-**Thanks to mrfixpl for creating the AA button:**
+**Thanks to mrfixpl for creating the AA button:**<br />
 https://github.com/mrfixpl/mib2-porsche-androidAuto-icon/tree/main/custom/30
 
 # Install AA button fix
