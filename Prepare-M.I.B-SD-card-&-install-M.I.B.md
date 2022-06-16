@@ -19,11 +19,15 @@
 ## 3.Prepare SD card
 :information_source: SD card with min. 4GB is required
 
-:warning: Format SD with FAT32 - other file systems will not work with M.I.B
+:warning: **Do not use microSD card**, only full seize.
+
+![grafik](https://user-images.githubusercontent.com/98130152/173999331-cd5ca75e-af2b-4292-8151-f3bd526ca777.png)
+
+:warning: **Format SD with FAT32** - other file systems will not work with M.I.B
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173432116-074cfb31-6614-4348-9fd7-57d542429647.png)
 
-:information_source: Always freshly format SD and make sure you select a good one.
+:information_source: **Always freshly format SD** and make sure you select a good one. Most issues after this point are related to bad SD cards or broken files/filesystem!
 
 :heavy_exclamation_mark: Do NOT put SD in write protected mode!
 
