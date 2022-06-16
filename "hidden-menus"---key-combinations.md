@@ -54,7 +54,7 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 ## BYG24
 
-![image](https://user-images.githubusercontent.com/98130152/174011318-a5ecd848-b84e-4e7b-89cf-73dc0d0cf22b.png)
+![image](https://user-images.githubusercontent.com/98130152/174011415-6487a5d9-df36-415f-b493-aa83c94b6798.png)
 
 :information_source: Key combination for screenshot was not discovered yet.
 
