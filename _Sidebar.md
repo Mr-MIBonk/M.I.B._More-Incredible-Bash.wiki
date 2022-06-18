@@ -22,6 +22,7 @@
 [MHI2 known passwords and hashes](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/MHI2----known-passwords-and-hashes)<br />
 [FEC overview](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/FEC-overview)<br />
 [SWDLClient - Error Code tables](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/SWDLClient---Error-Code-tables)<br />
+[ExceptionList BUG](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/ExceptionList-BUG)<br />
 
 
 
