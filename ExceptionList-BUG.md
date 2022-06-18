@@ -1,7 +1,3 @@
-ℹ️ This bug is fixed on current M.I.B versions and ifs-root-stage2 patches available since April 2020
-
-⚠️ Always get [latest M.I.B](https://mib.mibsolution.one/) version before patching.
-
 # Is my unit effected?<br />
 ℹ️ ⚠️**Please note:** This is not limited to M.I.B - many "experts" also use/used this method!<br />
 ℹ️ Mainly Audi units seem to be effected, but we also have seen VW.<br />
