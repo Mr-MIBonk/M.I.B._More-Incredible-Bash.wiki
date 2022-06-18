@@ -11,7 +11,7 @@
 ## 1.1 Cinterion Errors
 
 Error Code | Error Description
--- | --
+:-- | --
 128 | SHA1 checksum error! Please verify data on your download medium.[SWDL_ERROR_SHA1]
 150 | Inialization failed[SWDL_ERROR_CINTERION_INIT]
 151 | Transfer error while flashing device[SWDL_ERROR_CINTERION_TRANSFER]
@@ -22,14 +22,15 @@ Error Code | Error Description
 
 ## 1.2 DVD Errors
 
--- | --
+Error Code | Error Description
+:-- | --
 128 | SHA1 checksum error! Please verify data on your download medium.[SWDL_ERROR_SHA1]
 150 | Flash process failed[SWDL_ERROR_FLASHFAILED]
 
 ## 1.3 MMX2 Errors
 
 Error Code | Error Description
--- | --
+:-- | --
 128 | SHA1 checksum error! Please verify data on your download medium.[SWDL_ERROR_SHA1]
 150 | Could not save update info from emergency[SWDL_ERROR_SAVEUPDATEINFO]
 151 | Could not remove update info from emergency[SWDL_ERROR_REMOVEUPDATEINFO]
@@ -42,7 +43,7 @@ Error Code | Error Description
 ## 1.4 Generic Errors
 
 Error Code | Error Description
--- | --
+:-- | --
 220 | Not enough memory to allocate[SWDL_ERROR_MALLOC]
 221 | Memory comparison failed[SWDL_ERROR_MEMCMP]
 222 | Driver has returned an error[SWDL_ERROR_DRIVER]
@@ -87,7 +88,7 @@ Filecopy will be executed for the following packages:
 ## 2.1 FileCopy Errors
 
 Error Code | Error Description
--- | --
+:-- | --
 128 | reserved[FC_ERRORS_BACKUP_BEFOR_COPY_OTHER_ERROR]
 129 | file/folder could not be removed[FC_ERRORS_DELETE_DEST_BEFORE_COPY_RMDIR_ERROR]
 130 | file version info write failed[FC_ERRORS_WRITE_FILE_INFO_OPEN]
