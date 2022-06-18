@@ -3,15 +3,17 @@
 ⚠️ Always get [latest M.I.B](https://mib.mibsolution.one/) version before patching.
 
 # Is my unit effected?<br />
-⚠️ ℹ️ **Please note:** This is not limited to M.I.B - Many "experts" also use/used this method!<br />
-<br />
+ℹ️ ⚠️**Please note:** This is not limited to M.I.B - many "experts" also use/used this method!<br />
+ℹ️ Mainly Audi units seem to be effected, but we also have seen VW.<br />
 * Your unit was **patched before April 2020**?
 * Most likely EL (ExceptionList.txt) based patch was used.
 * It turned out, that especially on Audi units this kind of patch could cause the unit to freeze up during boot.
 * Unit does not react to any button or screen inputs and it is rebooting every 60s.
 
 # My unit is frozen, what can I do?
-
+ℹ️ Unit will freeze up after a cold boot - meaning it is stuck on some screen like, RADIO or settings. No response to touch inputs.<br />
+ℹ️ Reboot will occur every 60s.<br />
+<br />
 Good news, this can be fixed "easily"!<br />
 Back when the EL Bug was an issue patching with M.I.B was only possible via putty.<br />
 Hence, you still should have your D-Link USB-Ethernet adapter flying around!?<br />
