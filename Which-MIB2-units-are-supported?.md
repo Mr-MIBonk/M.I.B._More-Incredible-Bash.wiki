@@ -1,15 +1,14 @@
 :information_source: **All MHI2(Q) - MIB2 Harman High units are supported by M.I.B**
 
-Naming of MIB2 hardware is different between the brands as shown below.
+Naming of MIB2 hardware is different between the VAG brands:
 
 # MIB2 versions
 
 Brand | VW | SKODA | SEAT | AUDI | PORSCHE | BENTLEY 
 :--: | :--: | :--: | :--: | :--: | :--: | :--: 
-Model | Discovery Pro | Columbus | Navi System Plus | MMI Navigation Plus | Navigation Plus
-Type | MIB2<br />MIB2.5 | MIB2<br />MIB2.5 | MIB2 | MIB2 | PCM4<br />PCM4.1 
+Model | Discovery Pro | Columbus | Navi System Plus | MMI Navigation Plus | Navigation Plus | ❓
+Type | MIB2<br />MIB2.5 | MIB2<br />MIB2.5 | MIB2 | MIB2 | PCM4<br />PCM4.1 | ❓
 Train  | MHI2_VWG11<br />MHI2_VWG13 | MHI2_SKG11<br />MHI2_SKG13  | MHI2_SEG11 | MHI2_AU<br />MHI2Q_AU | MHI2_POG11<br />MHI2_POG24 | MHI2_BYSUV<br />MHI2_BYG24 
-  |   |   |   |   |   | 
 
 ## How to check your train version?
 
@@ -36,8 +35,9 @@ US market does have SIRIUS based radio.<br />
 
 ## MHI2Q
 
-AUDI has so calles MHI2Q units for some of their car model. They are widely based on the MHI2 hardware and also build by HARMAN.
-Fully supported by M.I.B
+AUDI has so called MHI2Q units for some of their car models: A4-A5-Q5-Q7<br />
+They are widely based on the MHI2 hardware and also build by HARMAN.<br />
+ℹ️ **Fully supported by M.I.B**<br />
 
 ## HARMAN
 Most of the units are directly built by HARMAN.
