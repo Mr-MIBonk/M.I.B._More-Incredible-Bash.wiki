@@ -21,6 +21,7 @@
 [FW compatibility table](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/M.I.B.-FW-compatibility-table)<br />
 [MHI2 known passwords and hashes](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/MHI2----known-passwords-and-hashes)<br />
 [FEC overview](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/FEC-overview)
+[SWDLClient - Error Code tables](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/SWDLClient---Error-Code-tables)
 
 
 
