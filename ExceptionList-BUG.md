@@ -1,7 +1,7 @@
 # Is my unit effected?<br />
 ℹ️ ⚠️**Please note:** This is not limited to M.I.B - many "experts" also use/used this method!<br />
 ℹ️ Mainly Audi units seem to be effected, but we also have seen VW.<br />
-* Your unit was **patched before April 2020**?
+* Your unit was **patched before April 2021**?
 * Most likely EL (ExceptionList.txt) based patch was used.
 * It turned out, that especially on Audi units this kind of patch could cause the unit to freeze up during boot.
 * Unit does not react to any button or screen inputs and it is rebooting every 60s.
