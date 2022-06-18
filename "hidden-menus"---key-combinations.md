@@ -28,7 +28,8 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 # PORSCHE
 
-:information_source: **Please note:** You have to press these key combinations while you are on HOME screen!
+:information_source: **Please note:** Follow key order press button (1) 1st and button (2) quickly after<br />
+:information_source: **Please note:** You have to press these key combinations while you are on HOME screen!<br />
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173998392-d3d58ae1-d522-40e0-9ff0-79ed8952f22c.png)
 
@@ -44,7 +45,7 @@ A6/A7 MY 2015-2018 | ![grafik](https://user-images.githubusercontent.com/9813015
 
 # BENTLEY
 
-:information_source: **Please note:** You have to press these key combinations while you are on HOME screen!
+:information_source: **Please note:** You have to press these key combinations while you are on HOME screen!<br />
 
 ## BYSUV
 
