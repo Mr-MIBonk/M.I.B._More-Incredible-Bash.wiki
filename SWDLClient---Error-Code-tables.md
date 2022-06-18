@@ -3,9 +3,8 @@
 * missing files → bad FW archive or skipped files during copying to SD
 * damaged SD card! → this one is very often the case
 
-
 ⚠️ Always get a 2nd SD just in case something is wrong! <br />
-And yes, also brand new SD cards can be bad!<br />
+   And yes, also brand new SD cards can be bad!<br />
 
 # 1. Device specific errors
 
