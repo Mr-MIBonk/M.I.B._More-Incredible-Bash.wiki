@@ -43,6 +43,13 @@
 
 ![ENABLE_NAVIGATION_REGION](https://user-images.githubusercontent.com/98130152/174410072-ae8ee6a3-cc34-46ba-a2f5-7430dfddd79a.png)
 
+# Network configuration
+![Network_MENU](https://user-images.githubusercontent.com/98130152/174436857-92edd091-682d-4c01-afcb-d85468d530a8.png)
+![WLAN_ACTIVATION](https://user-images.githubusercontent.com/98130152/174436868-edee10d6-c1a7-447c-84a2-6a4f1435ad28.png)
+![WLAN_STATUS](https://user-images.githubusercontent.com/98130152/174436896-6204abee-a939-4fc5-a3f9-1f2a5b07dec6.png)
+![WLAN_INFORMATION](https://user-images.githubusercontent.com/98130152/174436921-db3f21f0-e0d6-4f16-8acb-0097bfd9f239.png)
+![ETHERNET_CONFIGURATION](https://user-images.githubusercontent.com/98130152/174436932-7a52b8b6-9358-4fd1-91f3-1ae2231e23fa.png)
+
 
 
 
