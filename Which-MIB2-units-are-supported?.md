@@ -26,7 +26,7 @@ Use [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/
 :information_source: FW can be flashed between all markets, with obvious limitations to hardware (e.g. Sirius will not work in EU, DAB not in the US).
 
 Even though MHI2 units are used by various VAG brands and run slightly different versions of software with the main differente being the GUI.
-The hardware itself is absolut identical.
+The hardware itself is [absolut identical](https://mibwiki.one/share/93cb3593-256e-44c7-91b8-3b6a68701d6b).
 
 ![image](https://user-images.githubusercontent.com/98130152/173668606-0250fd53-ed8e-4057-910a-476283de5a4e.png)<br />
 2x SD card slots are standard, the SIM card tray in the middle is optional.<br />
