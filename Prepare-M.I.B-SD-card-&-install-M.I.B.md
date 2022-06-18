@@ -6,9 +6,9 @@
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173429464-dfb4c52d-99cd-4f69-8c7f-62091251067e.png)
 
-:information_source: You might also want to get latest [patch collection ](https://mib.mibsolution.one) 
-
-![image](https://user-images.githubusercontent.com/98130152/173449188-c3ebf037-d4ed-43e1-a35a-40c42d1811c5.png)
+:information_source: You might also want to get latest [patch collection ](https://mib.mibsolution.one)<br />
+![image](https://user-images.githubusercontent.com/98130152/173449188-c3ebf037-d4ed-43e1-a35a-40c42d1811c5.png)<br />
+⚠️ mibsolution.one can be very slow - try [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
 
 ## 2. Open zip archive:
 
