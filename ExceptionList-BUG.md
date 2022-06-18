@@ -2,8 +2,9 @@
 
 ⚠️ Always get [latest M.I.B](https://mib.mibsolution.one/) version before patching.
 
-# Is my unit effected?
-
+# Is my unit effected?<br />
+⚠️ ℹ️ **Please note:** This is not limited to M.I.B - Many "experts" also use/used this method!<br />
+<br />
 * Your unit was **patched before April 2020**?
 * Most likely EL (ExceptionList.txt) based patch was used.
 * It turned out, that especially on Audi units this kind of patch could cause the unit to freeze up during boot.
