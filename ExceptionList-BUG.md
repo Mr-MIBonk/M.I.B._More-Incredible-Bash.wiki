@@ -27,6 +27,6 @@ Access unit via Putty and run the following command:<br />
 To permanently fix this issue you have to replace the custom EL with the stock one and edit the FecContainer.fec. Most of the patches available before April 2020 had already a FEC patch included, so applying a new ifs-root-stage2 is not required in most cases.<br />
 
 Use M.I.B and run the following command to replace EL with stock version (BUG free) and edit FecContainer.fec:<br />  
-![image](https://user-images.githubusercontent.com/98130152/174429836-8feea890-30ed-495d-b054-e29870a0a790.png)<br />  
+![add_feccontainer](https://user-images.githubusercontent.com/98130152/174430519-f32881bc-3925-474f-8f64-d030b0d16364.png)<br />  
 run "Add new FEcs to FecContainer.fec"
 
