@@ -1,5 +1,12 @@
 # I - Prepare M.I.B SD card
 
+There is also a video guide for Audi available now:
+https://www.youtube.com/watch?v=eAQgzYlnSrA&t=110s
+
+Also other brands can have a look, as the general steps are very similar.
+GUI will differ a bit as well as button combinations for [hidden menus](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations).
+
+
 ## 1. Download latest M.I.B version:
 
 :information_source: Always check for latest M.I.B [release](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/releases)
