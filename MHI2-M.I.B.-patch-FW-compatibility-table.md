@@ -3,6 +3,7 @@ Below a list of all FW versions tested with M.I.B.
 | Train                        | Brand   | Country | Model       | Hash           | Password  |
 |------------------------------|---------|---------|-------------|----------------|-----------|
 | MHI2_CN_AUG22_S0038_MU0038   | AUDI    | CN      | A4/A5/Q5/Q7 | h3Urw56qsfAX2  | SujqkaMY  |
+| MHI2_CN_AUG22_S0039_MU0039   | AUDI    | CN      | A4/A5/Q5/Q7 | h3Urw56qsfAX2  | SujqkaMY  |
 | MHI2_CN_AUG22_P0618_MU0618   | AUDI    | CN      | A4/A5/Q5/Q7 | bUft6BktUlBJo  | 2aB0iMCE  |
 | MHI2_CN_AUG22_K0730_MU0729   | AUDI    | CN      | A4/A5/Q5/Q7 | YOeexrS1o01TU  | C4meu6a0  |
 | MHI2_CN_AU276_P1214_MU1214   | AUDI    | CN      |             | 88PTlG6BPJk6M  | 2yavoUEZ  |
@@ -22,15 +23,15 @@ Below a list of all FW versions tested with M.I.B.
 | MHI2_ER_AU276_P5509_MU1474   | AUDI    | EU      | Q2          | ug1FAyY3OR6QU  | 4SapOKAq  |
 | MHI2_ER_AU276_P5510_MU1477   | AUDI    | EU      | Q2          | ug1FAyY3OR6QU  | 4SapOKAq  |
 | MHI2_ER_AU276_P5502_MU1460   | AUDI    | EU      | Q2          | ug1FAyY3OR6QU  | 4SapOKAq  |
-| MHI2_ER_AU37x_P3620_MU0679   | AUDI    | EU      | Audi A3     | CRQvLXBZHo.vk  | SRT#R00t  |
+| MHI2_ER_AU37x_P3620_MU0679   | AUDI    | EU      | Audi   A3   | CRQvLXBZHo.vk  | SRT#R00t  |
 | MHI2_ER_AU37x_P4159_MU1106   | AUDI    | EU      | Audi A3     | ADy5FeoleTqjg  | 4SapmKoq  |
-| MHI2_ER_AU37x_P4203_MU1168   | AUDI    | EU      | Audi A3     | ADy5FeoleTqjg  | 4SapmKoq  |
+| MHI2_ER_AU37x_P4203_MU1168   | AUDI    | EU      | Audi   A3   | ADy5FeoleTqjg  | 4SapmKoq  |
 | MHI2_ER_AU37x_P5089_MU1326   | AUDI    | EU      | Audi A3     | ADy5FeoleTqjg  | 4SapmKoq  |
-| MHI2_ER_AU37x_P5153_MU1326   | AUDI    | EU      | Audi A3     | ADy5FeoleTqjg  | 4SapmKoq  |
+| MHI2_ER_AU37x_P5153_MU1326   | AUDI    | EU      | Audi   A3   | ADy5FeoleTqjg  | 4SapmKoq  |
 | MHI2_ER_AU43x_P5098_MU1339   | AUDI    | EU      | Audi TT     | KwYl9yC6fLZg2  | 4SapIKYq  |
-| MHI2_ER_AU43x_P5151_MU1339   | AUDI    | EU      | Audi TT     | KwYl9yC6fLZg2  | 4SapIKYq  |
+| MHI2_ER_AU43x_P5151_MU1339   | AUDI    | EU      | Audi   TT   | KwYl9yC6fLZg2  | 4SapIKYq  |
 | MHI2_ER_AU43x_P5404_MU1479   | AUDI    | EU      | Audi TT     | KwYl9yC6fLZg2  | 4SapIKYq  |
-| MHI2_ER_AU43x_P5406_MU1489   | AUDI    | EU      | Audi TT     | KwYl9yC6fLZg2  | 4SapIKYq  |
+| MHI2_ER_AU43x_P5406_MU1489   | AUDI    | EU      | Audi   TT   | KwYl9yC6fLZg2  | 4SapIKYq  |
 | MHI2_ER_AU57x_S2519_MU0389   | AUDI    | EU      | A6/A7/A8    | WmRI0ymbfbbUw  | GgsAWalI  |
 | MHI2_ER_AU57x_K2589_MU1429   | AUDI    | EU      | A6/A7/A8    | WmRI0ymbfbbUw  | GgsAWalI  |
 | MHI2_ER_AU57x_K3663_MU1425   | AUDI    | EU      | A6/A7/A8    | y3KPlFJ9S9Qno  | A2ywIXaE  |
@@ -63,6 +64,8 @@ Below a list of all FW versions tested with M.I.B.
 | MHI2_ER_POG11_P5158_MU1443   | Porsche | EU      |             | 8q39wCdF2Gomw  | ksaRoJgY  |
 | MHI2_ER_POG11_P5176_MU1452   | Porsche | EU      |             | 8q39wCdF2Gomw  | ksaRoJgY  |
 | MHI2_ER_POG11_P5185_MU1475   | Porsche | EU      |             | 8q39wCdF2Gomw  | ksaRoJgY  |
+| MHI2_ER_POG24_P3646_MU0936   | Porsche | EU      |             | eGBTe5XGvyUTc  |           |
+| MHI2_ER_POG24_P4191_MU1144   | Porsche | EU      |             | 3.3eTrJawunXI  | kuaRoJgY  |
 | MHI2_ER_POG24_K4224_MU1199   | Porsche | EU      |             | 3.3eTrJawunXI  | kuaRoJgY  |
 | MHI2_ER_POG24_P5100_MU1341   | Porsche | EU      |             | L1EXJkJPu0ZpU  | kuaRoJgY  |
 | MHI2_ER_POG24_P5135_MU1417   | Porsche | EU      |             | L1EXJkJPu0ZpU  | kuaRoJgY  |
@@ -110,9 +113,10 @@ Below a list of all FW versions tested with M.I.B.
 | MHI2_JP_AU62x_P0701_MU0616   | AUDI    | JP      |             | Xtu1T/wMEokjo  | 4aWW6S6m  |
 | MHI2_TW_VW48x_P0725_MU0725   | VW      | TW      |             | 0G1VIDURFbd8.  | Mp0s8CaG  |
 | MHI2_TW_VW48x_P0952_MU0836   | VW      | TW      |             | XV/QUq8YeN4rk  | 6Aab2kep  |
-| MHI2_TW_AU37x_P0901_MU0816   | AUDI    | TW      | Audi A3     | EkUmbZonJSe9M  | MiaxyoYJ  |
+| MHI2_TW_AU37x_P0901_MU0816   | AUDI    | TW      | Audi   A3   | EkUmbZonJSe9M  | MiaxyoYJ  |
 | MHI2_US_AU276_P5083_MU1312   | AUDI    | US      | Q2          | 5Qg/rnSz6O9U2  | i6aesS0k  |
-| MHI2_US_AU37x_P5107_MU1363   | AUDI    | US      | Audi A3     | 3Prpp7awgK3OU  | i6aeySCk  |
+| MHI2_US_AU37x_P5107_MU1363   | AUDI    | US      | Audi   A3   | 3Prpp7awgK3OU  |           |
+| MHI2_US_AU37x_K5512_1_MU1484 | AUDI    | US      | Audi A3     | 3Prpp7awgK3OU  |           |
 | MHI2_US_AU43x_K1083_MU1412   | AUDI    | US      | TT          | iTU5jMSWigSls  | aAWqKW6w  |
 | MHI2_US_AU43x_P5124_MU1389   | AUDI    | US      | TT          | hJeq.IDqYhTJ2  | i6aegSMk  |
 | MHI2_US_AU43x_P5180_MU1462   | AUDI    | US      | TT          | hJeq.IDqYhTJ2  | i6aegSMk  |
@@ -131,6 +135,7 @@ Below a list of all FW versions tested with M.I.B.
 | MHI2Q_CN_AUG22_K1004_MU1003  | AUDI    | CN      | A4/A5/Q5/Q7 | I6mv2x3OT4/gw  | 2yaiMo8R  |
 | MHI2Q_JP_AUG22_P1017_MU1017  | AUDI    | JP      |             | x47X1Di3jOkwA  | 2yabOGIO  |
 | MHI2Q_KR_AUG22_P1018_MU1018  | AUDI    | KR      |             | 7p2VFEe3zoU7o  | 2yapoK8n  |
+| MHI2_US_POG11_P2145_MU0405   | Porsche | US      |             | GuTjWBkV4ABr6  |           |
 | MHI2_US_POG11_P3300_MU0809   | Porsche | US      |             | brWtVCU7RcmTw  | KaIsuEK0  |
 | MHI2_US_POG11_P4151_MU1097   | Porsche | US      |             | FSAaRTRYezlc.  | CeaCCDmi  |
 | MHI2_US_POG11_P4173_MU1120   | Porsche | US      |             | wCvBZ8buAIz/E  | ksaRoJgY  |
