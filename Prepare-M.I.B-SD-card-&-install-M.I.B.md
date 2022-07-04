@@ -92,7 +92,7 @@ You will see a summary of the installed packages, all completed will be marked Y
 2. The next Screen will present something like this: "Start diagnostic tester: Main unit/version...".
 3. **Press CANCEL**
 
-:information_source: You might notice a Software Version Management Error (SVM) in 5F after M.I.B install. Remove it by running ["SVM fix" function](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Main-M.I.B-functions#svm-fix) in M.I.B
+:information_source: You might notice a Software Version Management Error (SVM) in 5F via OBD after M.I.B is installed. Remove it by running ["SVM fix" function](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Main-M.I.B-functions#svm-fix) in M.I.B
 
 # III - Enter Green Engineering Menu (GEM) to run M.I.B
 
