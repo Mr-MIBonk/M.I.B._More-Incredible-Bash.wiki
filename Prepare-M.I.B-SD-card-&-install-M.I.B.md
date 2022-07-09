@@ -155,6 +155,11 @@ After M.I.B installation is finished and the unit has booted up you have to ente
 
 Use the GEM [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) valid for your unit to enter GEM.
 
+Depending on your car brand and model navigation in GEM can differ:
+* AUDI: Most Audi utilize controls in center console to navigate and selsct
+* Touch screens: All cars with touch screen use the screen for navigation<br />
+![image](https://user-images.githubusercontent.com/98130152/178123777-8b7d6422-49da-43f6-8219-2d389e9dc6dc.png)
+
 # 1. Select =>m.i.b.<= from GEM menu
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173447457-c4174b4a-2fd8-4127-ba17-996f3a3155d6.png)
