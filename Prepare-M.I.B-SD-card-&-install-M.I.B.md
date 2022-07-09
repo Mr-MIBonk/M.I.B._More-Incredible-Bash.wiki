@@ -11,7 +11,7 @@ Therefore, **always connect external power while flashing**. <br />
 ## Trouble shooting
 
 ### 1. Bad SD card, missing or corrupted files or even damaged file systems
-* Hence, make sure your SD card and files are OK.
+* Make sure your SD card and files are OK.
 * Take a 2nd SD card and recreate it if any strange issues pop up. <br />
 
 :information_source: This is out TOP 1 issue. Many SD cards are BAD!<br />
