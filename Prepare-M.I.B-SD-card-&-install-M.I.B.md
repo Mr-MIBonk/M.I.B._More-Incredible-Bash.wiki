@@ -17,7 +17,7 @@ Therefore, **always connect external power while flashing**. <br />
 :information_source: This is out TOP 1 issue. Many SD cards are BAD!<br />
 
 ### 2. Provide M.I.B backup and LOG files in case of issues
-:warning: ALWAYS be prepared to share a zipped version of your Backup and LOG from M.I.B SD card if you have an issue and need help.<br />
+:warning: ALWAYS be prepared to share a zipped version of your backup and LOG from M.I.B SD card if you have an issue and [need help](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Get-help).<br />
 :information_source: Share LOG directly with placing your request for support. Backup on request.<br />
 * Backup folder: M.I.B SD /backup/<br />
 * LOG folder: M.I.B SD /backup/logs/<br />
@@ -31,7 +31,7 @@ Therefore, **always connect external power while flashing**. <br />
 ### 4. No input possible to screen
 * You get some screen, but you are not able to input anything
 * this can gave several - not so good - reasons
-* follow 2. and get help
+* follow 2. and [get help](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Get-help)
 
 ### 5. No input possible to screen + 60s reboots of unit
 * Most likely Unit was patched before early 2021 - EL BUG
@@ -40,7 +40,7 @@ Therefore, **always connect external power while flashing**. <br />
 ### 6. Unit lost power during flash
 * Not nice, but also not bad
 * Can be recovered
-* follow 2. and get help
+* follow 2. and [get help](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Get-help)
 
 # I - Prepare M.I.B SD card
 
