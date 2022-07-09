@@ -1,13 +1,14 @@
 # 0 - Start reading here if you are completely new to the topic
 
-**M.I.B** stands for - **More Incredible Bash** - and is a coding and script collection running in [**GEM** - **Green Engineering Menu**](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Green-Engineering-Menu) - which enables you to do some fun stuff on your MHI2 unit.<br />
+**M.I.B** stands for - **More Incredible Bash** <br />
+A coding and script collection running in [**GEM** - **Green Engineering Menu**](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Green-Engineering-Menu) - which enables you to do some fun stuff on your MHI2 unit.<br />
 ## [Which MIB2 units are supported by M.I.B ](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F)
-## Trouble shooting
 
-:information_source: **Bricking your unit badly or even completely is impossible while using M.I.B.** <br />
+## :information_source:**Bricking your unit is impossible while using M.I.B.**:information_source:<br /> <br />
 Worst case that can happen while using M.I.B is, that you have a power failure during flashing. <br />
-Therefore, always connect external power while flashing. <br />
+Therefore, **always connect external power while flashing**. <br />
 
+## Trouble shooting
 
 ### 1. Bad SD card, missing or corrupted files or even damaged file systems
 * Hence, make sure your SD card and files are OK.
@@ -109,13 +110,17 @@ M.I.B will **automatically** select the right one!
 # II - Install M.I.B
 
 In detail the installation process is different on all brands due to slightly different design of the graphical user interface.
-However, the main steps are always the same.
+However, the main steps are always the same and very similar.
+
+:warning: Before continuing make sure your car battery is fully charged and you have external power supply ready <br />
+:information_source: You do not have to turn ignition on for operating MIB2 unit and using M.I.B.<br />
+Just power MIB2 unit on - press and hold power button. 
 
 Each brand and also certain train versions have their own [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) to enter "hidden" menus.
 
 ## Start installation
 
-1. Enter Service Mode Menu/Red Engineering Menu (REM) <br />
+1. Enter Service Mode Menu/Red Engineering Menu (REM)
 2. Select Software Update
 3. Select installation source --> SD card (SD1) (--> select Standard) --> select "M.I.B. Launcher V1.0"
 4. Only one package will be updated --> Launcher Y
@@ -132,8 +137,10 @@ Each brand and also certain train versions have their own [key combinations](htt
 |   |   |   |
 
 ## Unit will reboot three times
+Screen will go black and you will see the boot screen, as well as some update relates screens for a while. <br />
+Overall process will take about 5-10 minutes. <br />
 
-You will see a summary of the installed packages, all completed will be marked Y(es) (only Launcher in case of M.I.B install).
+After installation is finished you will see a summary of the installed packages, all completed will be marked Y(es) (only Launcher in case of M.I.B install).
 1. Go back on that screen/exit the screen.
 2. The next Screen will present something like this: "Start diagnostic tester: Main unit/version...".
 3. **Press CANCEL**
