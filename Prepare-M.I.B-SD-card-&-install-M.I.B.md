@@ -4,18 +4,36 @@
 ## [Which MIB2 units are supported by M.I.B ](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F)
 ## Trouble shooting
 
-### 1. Most issues we see are related to bad SD card, missing or corrupted files or even damaged file systems
+### 1. Bad SD card, missing or corrupted files or even damaged file systems
 * Hence, make sure your SD card and files are OK.
-* Take a 2nd SD card and recreate it if any strange issues pop up. 
-### 2. Always share your M.I.B backup and LOG files in case of troubles
-:warning: ALWAYS share a zipped version of your Backup and LOG from M.I.B SD card if you have an issue and need help.
-* Backup folder: M.I.B SD /backup/
-* LOG folder: M.I.B SD /backup/logs/
-![image](https://user-images.githubusercontent.com/98130152/178121656-0919d0b0-59e9-4527-8316-9dc3332ebebc.png)
+* Take a 2nd SD card and recreate it if any strange issues pop up. <br />
 
-![image](https://user-images.githubusercontent.com/98130152/178121645-ea5e1615-17a8-4c0d-8dc5-6932dcfd6806.png)
+:information_source: This is out TOP 1 issue. Many SD cards are BAD!<br />
+
+### 2. Provide M.I.B backup and LOG files in case of issues
+:warning: ALWAYS be prepared to share a zipped version of your Backup and LOG from M.I.B SD card if you have an issue and need help.<br />
+:information_source: Share LOG directly with placing your request for support. Backup on request.<br />
+* Backup folder: M.I.B SD /backup/<br />
+* LOG folder: M.I.B SD /backup/logs/<br />
+![image](https://user-images.githubusercontent.com/98130152/178121656-0919d0b0-59e9-4527-8316-9dc3332ebebc.png)<br />
+![image](https://user-images.githubusercontent.com/98130152/178121645-ea5e1615-17a8-4c0d-8dc5-6932dcfd6806.png)<br />
+
+### 3. Unit not responding - black screen - after reboot
+* Sadly, a VAG issue. On very rare occasions the unit can get stuck in an undefined state after reboot<br />
+* Pull fuse or disconnect car battery to get unit back up and running<br />
+
+### 4. No input possible to screen
+* You get some screen, but you are not able to input anything
+* this can gave several - not so good - reasons
+* follow 2. and get help
+
+### 5. No input possible to screen + 60s reboots of unit
+* Most likely Unit was patched before early 2021 - EL BUG
+* Follow this guide - [Fix ExceptionList BUG](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/ExceptionList-BUG)
 
 
+
+These files will be rquired to get you 
 # I - Prepare M.I.B SD card
 
 There is also a video guide for Audi available showing the overall process:<br />
