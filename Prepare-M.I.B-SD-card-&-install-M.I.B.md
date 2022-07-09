@@ -4,6 +4,11 @@
 ## [Which MIB2 units are supported by M.I.B ](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F)
 ## Trouble shooting
 
+:information_source: **Bricking your unit badly or even completely is impossible while using M.I.B.** <br />
+Worst case that can happen while using M.I.B is, that you have a power failure during flashing. <br />
+Therefore, always connect external power while flashing. <br />
+
+
 ### 1. Bad SD card, missing or corrupted files or even damaged file systems
 * Hence, make sure your SD card and files are OK.
 * Take a 2nd SD card and recreate it if any strange issues pop up. <br />
@@ -31,9 +36,11 @@
 * Most likely Unit was patched before early 2021 - EL BUG
 * Follow this guide - [Fix ExceptionList BUG](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/ExceptionList-BUG)
 
+### 6. Unit lost power during flash
+* Not nice, but also not bad
+* Can be recovered
+* follow 2. and get help
 
-
-These files will be rquired to get you 
 # I - Prepare M.I.B SD card
 
 There is also a video guide for Audi available showing the overall process:<br />
