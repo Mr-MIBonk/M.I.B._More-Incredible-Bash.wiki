@@ -1,10 +1,28 @@
+# 0 - Start reading here if you are completely new to the topic
+
+**M.I.B** stands for - **More Incredible Bash** - and is a coding and script collection running in [**GEM** - **Green Engineering Menu**](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/GEM---Green-Engineering-Menu) - which enables you to do some fun stuff on your MHI2 unit.<br />
+## [Which MIB2 units are supported by M.I.B ](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F)
+## Trouble shooting
+
+### 1. Most issues we see are related to bad SD card, missing or corrupted files or even damaged file systems
+* Hence, make sure your SD card and files are OK.
+* Take a 2nd SD card and recreate it if any strange issues pop up. 
+### 2. Always share your M.I.B backup and LOG files in case of troubles
+:warning: ALWAYS share a zipped version of your Backup and LOG from M.I.B SD card if you have an issue and need help.
+* Backup folder: M.I.B SD /backup/
+* LOG folder: M.I.B SD /backup/logs/
+![image](https://user-images.githubusercontent.com/98130152/178121656-0919d0b0-59e9-4527-8316-9dc3332ebebc.png)
+
+![image](https://user-images.githubusercontent.com/98130152/178121645-ea5e1615-17a8-4c0d-8dc5-6932dcfd6806.png)
+
+
 # I - Prepare M.I.B SD card
 
-There is also a video guide for Audi available now:<br />
+There is also a video guide for Audi available showing the overall process:<br />
 [![image](http://img.youtube.com/vi/eAQgzYlnSrA/0.jpg)](https://www.youtube.com/watch?v=eAQgzYlnSrA&t=110s)
 
-Also other brands can have a look, as the general steps are very similar.
-GUI will differ a bit as well as button combinations for [hidden menus](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations).
+Even though this video is made for Audi, also other brands can have a look, as the general process is very similar.
+GUI will differ as well as button combinations for [hidden menus](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations).
 
 
 ## 1. Download latest M.I.B version:
@@ -13,9 +31,10 @@ GUI will differ a bit as well as button combinations for [hidden menus](https://
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173429464-dfb4c52d-99cd-4f69-8c7f-62091251067e.png)
 
+### Download latest patch collection:
 :information_source: You might also want to get latest [patch collection ](https://mib.mibsolution.one)<br />
 ![image](https://user-images.githubusercontent.com/98130152/173449188-c3ebf037-d4ed-43e1-a35a-40c42d1811c5.png)<br />
-⚠️ mibsolution.one can be very slow - try [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
+⚠️ mibsolution.one can be very slow - use [this solution](https://mibwiki.one/share/99dda9a7-06e2-4673-a5df-2ea7e0eb18cb) to get faster downloads<br />
 
 ## 2. Open zip archive:
 
@@ -23,7 +42,7 @@ GUI will differ a bit as well as button combinations for [hidden menus](https://
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173429637-5e592be6-46a3-4dab-a470-c14ce9b345c6.png)
 
-## 3.Prepare SD card
+## 3. Prepare SD card
 :information_source: SD card with min. 4GB is required
 
 :warning: **Do not use microSD card**, only full seize.
@@ -46,9 +65,11 @@ GUI will differ a bit as well as button combinations for [hidden menus](https://
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173430275-c24010ba-07b5-45f4-86b2-2ae13d66d671.png)
 
-Add patch files:
+### Add patch files:
 
-:information_source: You can unpack all patches or just the one for your specific FW. M.I.B will **automatically** select the right one!
+:information_source: You can unpack all patches or just the one for your specific FW.
+
+M.I.B will **automatically** select the right one!
 
 ![image](https://user-images.githubusercontent.com/98130152/173449627-a53777da-7d52-458b-82d9-1b195b3f9a2c.png)
 
