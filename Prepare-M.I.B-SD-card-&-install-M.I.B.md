@@ -48,7 +48,7 @@ Therefore, **always connect external power while flashing**. <br />
 
 :information_source: Even though these videos are brand specific the general process is very similar.<br />
 GUI will differ as well as button combinations for [hidden menus](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations).<br />
-Keep in mind that these videos might be out of date over time with new M.I.B versions coming available. Therefore, always read the text below as well. General installation process will not change.
+:warning: Keep in mind that these videos might be out of date over time with new M.I.B versions coming available. Therefore, always read the text below as well. General installation process will not change.
 
 ### AUDI
 Video guide for Audi available showing the overall process:<br />
