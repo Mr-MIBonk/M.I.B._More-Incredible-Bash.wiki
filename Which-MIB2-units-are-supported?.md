@@ -16,7 +16,7 @@ The so called train of your MIB2 unit is required to identify the specific softw
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173676116-f9cd2602-8e74-4441-b4e2-93c3789a2f83.png)
 
-Use [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) to enter Engineering Menu on your unit and check your train version.
+**Use [key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations) to enter Engineering Menu** on your unit and check your train version.
 
 ![grafik](https://user-images.githubusercontent.com/98130152/173677109-633cc78e-32e1-408b-836a-ea3a536a5126.png)
 
