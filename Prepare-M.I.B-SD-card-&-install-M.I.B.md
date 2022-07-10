@@ -8,7 +8,7 @@ A coding and script collection running in [**GEM** - **Green Engineering Menu**]
 Worst case that can happen while using M.I.B is, that you have a power failure during flashing. <br />
 Therefore, **always connect external power while flashing**. <br />
 
-## Trouble shooting
+## ⚠️ Trouble shooting ⚠️
 
 ### 1. Bad SD card, missing or corrupted files or even damaged file systems
 * Make sure your SD card and files are OK.
