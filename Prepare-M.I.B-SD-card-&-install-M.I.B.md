@@ -44,12 +44,18 @@ Therefore, **always connect external power while flashing**. <br />
 
 # I - Prepare M.I.B SD card
 
-There is also a video guide for Audi available showing the overall process:<br />
-[![image](http://img.youtube.com/vi/eAQgzYlnSrA/0.jpg)](https://www.youtube.com/watch?v=eAQgzYlnSrA&t=110s)
+## Youtube videos
 
-Even though this video is made for Audi, also other brands can have a look, as the general process is very similar.
+:information_source: Even though these videos are brand specific the general process is very similar.<br />
 GUI will differ as well as button combinations for [hidden menus](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations).
 
+### AUDI
+Video guide for Audi available showing the overall process:<br />
+[![image](http://img.youtube.com/vi/eAQgzYlnSrA/0.jpg)](https://www.youtube.com/watch?v=eAQgzYlnSrA)
+
+### Porsche
+Video guide for Porsche available showing the overall process:<br />
+[![image](http://img.youtube.com/vi/-MBCakNl7Dw/0.jpg)](https://www.youtube.com/watch?v=-MBCakNl7Dw)
 
 ## 1. Download latest M.I.B version:
 
