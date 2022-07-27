@@ -140,7 +140,7 @@ The unit might briefly display a message on screen notifying you that the system
 This is normal, just wait for the reboot.<br />
 ⚠️ Do NOT remove SD card
 
-Scxreen and message will differ between MHI2 brands - on SKODA it looks like this:<br />
+Screen layout and message will differ between MHI2 brands - on SKODA it looks like this:<br />
 ![image](https://user-images.githubusercontent.com/98130152/181376555-7d6c7f84-9e48-4fb0-bff5-72887a3cfb81.png)
 
 
