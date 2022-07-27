@@ -130,7 +130,7 @@ Each brand and also certain train versions have their own [key combinations](htt
 ### Automatic install (recommended)
 
 `Swdlautorun.txt` in root will trigger an automatic installation of M.I.B without further user interaction.<br />
-ℹ️ This function is **deactivated **by default.<br />
+ℹ️ This function is **deactivated** by default.<br />
 <br />
 To enable automatic install rename `_Swdlautorun.txt` to `Swdlautorun.txt`<br />
 ![image](https://user-images.githubusercontent.com/98130152/181375963-0778604b-fb78-405a-b7c3-42c05298cfca.png)
@@ -164,6 +164,7 @@ Screen layout and message will differ between MHI2 brands - on SKODA it looks li
 ## Unit will reboot three times
 Screen will go black and you will see the boot screen, as well as some update relates screens for a while. <br />
 Overall process will take about 5-10 minutes. <br />
+Basic unit backup will already be created during installation of M.I.B. <br />
 
 After installation is finished you will see a summary of the installed packages, all completed will be marked Y(es) (only Launcher in case of M.I.B install).
 1. Go back on that screen/exit the screen.
@@ -190,7 +191,7 @@ Depending on your car brand and model navigation in GEM can differ:
 ![grafik](https://user-images.githubusercontent.com/98130152/173447457-c4174b4a-2fd8-4127-ba17-996f3a3155d6.png)
 
 # 2. Run backup
-
+ℹ️ Basic backup is run during M.I.B installation. This backup function will extend the backup with additional files.
 ![grafik](https://user-images.githubusercontent.com/98130152/173447593-99c5808a-6ac8-4f65-99b1-4640676b526f.png)
 
 # 3. Do stuff :smirk:
