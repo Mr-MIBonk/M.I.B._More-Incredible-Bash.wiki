@@ -31,3 +31,17 @@ optional args:
   -v, --verbose   Verbose logging
   -p, --pattern pattern(patch operation only) path to custom patch definition file (else internal one used)
 ```
+
+```
+$ ./mibpy -m bpatch -h
+usage: bpatch [-h] patches bin
+
+Patch Processor v1.1.0
+
+positional args:
+  patches         Patches description file
+  bin             input file to patch
+
+optional args:
+  -h, --help      show this message and exit
+```
