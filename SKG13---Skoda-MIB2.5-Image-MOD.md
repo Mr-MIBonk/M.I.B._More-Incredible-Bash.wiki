@@ -1,5 +1,5 @@
 This MOD can be installed from GEM
-![grafik](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/assets/98130152/7bdf55fe-4fec-4d80-958d-7df03b43145c)
+![grafik](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/assets/98130152/d5567470-d944-42a9-9a9e-02661c36813a)
 
 Background color - blue in pictures below - will adjust to selected ambient colour:
 
