@@ -20,6 +20,7 @@
 [Which MIB2 units are supported?](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Which-MIB2-units-are-supported%3F)<br />
 ["hidden menus" key combinations](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/%22hidden-menus%22---key-combinations)<br />
 [Patch Missing?](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/Patch-missing%3F)<br />
+[SKG13 IMAGE MOD](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/SKG13---Skoda-MIB2.5-Image-MOD)<br />
 
 # Knowledge Base
 [FW compatibility table](https://github.com/Mr-MIBonk/M.I.B._More-Incredible-Bash/wiki/MHI2-M.I.B.-patch-FW-compatibility-table)<br />
